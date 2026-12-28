@@ -1,2 +1,2 @@
-# fde-01-ticket-management-api
-My first FDE project - Customer Support Ticket Management API using Python and FastAPI
+# smart-restaurant-assistant
+Full-stack Smart Restaurant Assistant using Python, FastAPI, SQLite, and RAG-based AI chatbot
